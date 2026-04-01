@@ -1,0 +1,12 @@
+{
+  "architecture": [
+    31,
+    24,
+    24,
+    1
+  ],
+  "loss": "binary_crossentropy",
+  "learning_rate": 0.01,
+  "batch_size": 32,
+  "epochs": 100
+}
